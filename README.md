@@ -370,6 +370,8 @@ NL2SQL（自然语言转SQL）相关资料和实战代码请参考【[NL2SQL](ht
 
 MCP（Model Context Protocol）上下文管理相关资料和实战代码请参考【[MCP](https://github.com/ArronAI007/Awesome-AGI/tree/main/04-applications/mcp)】
 
+Health Vietnam MCP 是一个面向临床计算与多语种健康目录的零认证只读远程 MCP（Streamable HTTP）服务端，提供 12 个工具及 5 个 `SKILL.md` 技能（覆盖 WHO 亚太 BMI/TDEE、CKD-EPI 2021 eGFR、ADAG HbA1c-eAG、FIB-4、HOMA-IR 与严格 Zero-PHI 规范）。【[项目地址](https://github.com/healthvietnam/healthvietnam.com)】，【[MCP 端点](https://healthvietnam.com/mcp)】。
+
 ---
 
 ## 05. 开发框架
