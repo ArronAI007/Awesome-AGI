@@ -253,6 +253,7 @@ OpenAI 大模型API的调用案例，请参考【[OpenAI大模型](https://githu
 
 | Description| Paper | Code | Blog |
 | --- | --- | --- | --- |
+| ai-panel |  | [ai-panel Code](https://github.com/ai-dashboad/ai-panel) |  |
 | BentoML |  | [BentoML Code](https://github.com/bentoml/BentoML) |  |
 | CLIP-API-service |  |  |  |
 | CTranslate2 |  |  |  |
