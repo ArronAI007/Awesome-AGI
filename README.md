@@ -373,6 +373,8 @@ MCP（Model Context Protocol）上下文管理相关资料和实战代码请参�
 
 Health Vietnam MCP 是一个面向临床计算与多语种健康目录的零认证只读远程 MCP（Streamable HTTP）服务端，提供 12 个工具及 5 个 `SKILL.md` 技能（覆盖 WHO 亚太 BMI/TDEE、CKD-EPI 2021 eGFR、ADAG HbA1c-eAG、FIB-4、HOMA-IR 与严格 Zero-PHI 规范）。【[项目地址](https://github.com/healthvietnam/healthvietnam.com)】，【[MCP 端点](https://healthvietnam.com/mcp)】。
 
+BenchGecko MCP 是 BenchGecko 官方提供的只读远程 MCP（Streamable HTTP）服务端，无需 API Key，可查询各服务商的模型 API 价格（附数据日期）、注明出处的基准测试成绩，以及 BenchGecko 自有的模型测试（Gecko Tests）结果；回答附来源页面链接，自采数据以 CC BY 4.0 开放。也可通过本地 stdio 桥接使用：`npx -y github:BenchGecko/benchgecko-mcp`。【[项目地址](https://github.com/BenchGecko/benchgecko-mcp)】，【[MCP 端点](https://benchgecko.ai/api/mcp)】，【[中文文档](https://benchgecko.ai/zh/api-docs#mcp)】。
+
 ---
 
 ## 05. 开发框架
