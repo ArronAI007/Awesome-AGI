@@ -356,6 +356,7 @@ RAG实战主要分为LangChain框架实现和LlamaIndex框架实现，分别可�
 | XAgent |  | [XAgent Code](https://github.com/OpenBMB/XAgent) | [XAgent官网](https://x-agent.net/)，[XAgent Blog](https://blog.x-agent.net) |
 | Xlang |  |  |  |
 | Claude Code | Anthropic 推出的智能体编程工具，直接在终端运行，能够读取代码库、编辑文件、执行命令，并与开发工具深度集成。 |  | [Claude Code 学习笔记](https://github.com/ArronAI007/Awesome-AGI/tree/main/04-applications/agents/claude-code) |
+| CodeNomad | 面向 OpenCode V2 的开源跨平台原生多代理工作区（v2.1.2，MIT），基于 Rust/Rune 构建（零 Electron），支持多项目并行会话、递归 Missions、Git worktrees 隔离与 Android/iOS HTTPS 加密远程控制。 | [CodeNomad Code](https://github.com/NeuralNomadsAI/CodeNomad) | [官网](https://neuralnomadsai.org/)，[2.1 架构与基准测试](https://neuralnomadsai.org/blog/codenomad-2-1-zero-plugin-architecture-and-benchmarks/) |
 
 更多Agent实战代码请参考【[Agent](https://github.com/ArronAI007/Awesome-AGI/tree/main/04-applications/agents)】
 
